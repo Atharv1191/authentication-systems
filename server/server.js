@@ -16,7 +16,7 @@ connectDB();
 app.use(express.json());
 
 // Updated CORS Configuration
-const allowedOrigin = ['http://localhost:5173']; // Replace with your frontend URL
+const allowedOrigin = ['https://authentication-system-dusky.vercel.app']; // Replace with your frontend URL
 app.use(cors({
     origin: allowedOrigin, // Explicitly allow the frontend origin
     credentials: true,     // Allow cookies and credentials
